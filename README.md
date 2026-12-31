@@ -3,12 +3,12 @@
 Code and data for the paper
 
 > **CoCoSeg: Joint Conformal Prediction for Medical Image Segmentation and Derived Clinical Measurements**
-> Saqib Qamar¹, Parvez Ahmad², Ziyang Wang³
+> Saqib Qamar¹, Parvez Ahmad², Shakir Khan³
 > Manuscript submitted to the IEEE Journal of Biomedical and Health Informatics.
 
 ¹ Department of Intelligent Systems, KTH Royal Institute of Technology, Stockholm, Sweden  
 ² Auckland Bioengineering Institute, University of Auckland, Auckland, New Zealand  
-³ School of Computer Science and Digital Technologies, Aston University, Birmingham, UK  
+³ College of Computer and Information Sciences, IMSIU, Riyadh, KSA  
 Contact: sqama@kth.se
 
 ![The construction on one echocardiography patient](docs/overview.png)
@@ -100,7 +100,7 @@ files in `units/` and `CoCoSeg/results/` hold values derived from them (identifi
 
     @misc{qamar2026cocoseg,
       title  = {CoCoSeg: Joint Conformal Prediction for Medical Image Segmentation and Derived Clinical Measurements},
-      author = {Qamar, Saqib and Ahmad, Parvez and Wang, Ziyang},
+      author = {Qamar, Saqib and Ahmad, Parvez and Khan, Shakir},
       note   = {Manuscript submitted to the IEEE Journal of Biomedical and Health Informatics},
       url    = {https://github.com/sqbqamar/CoCoSeg},
       year   = {2026}
@@ -112,7 +112,4 @@ Please also cite CoCoNet (see its repository) and the data sets you use.
 
 MIT, see `LICENSE`. The code of CoCoNet is not included and keeps its own licence.
 
-## Use of AI
 
-An AI system (Claude, Anthropic) wrote the code, ran the experiments, produced the figures and tables and
-drafted the paper; see the Acknowledgment of the paper.
