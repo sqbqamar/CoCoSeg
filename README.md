@@ -4,6 +4,7 @@ Code and data for the paper
 
 > **CoCoSeg: Joint Conformal Prediction for Medical Image Segmentation and Derived Clinical Measurements**
 > Saqib Qamar¹, Parvez Ahmad², Shakir Khan³
+
 > Manuscript submitted to the IEEE Journal of Biomedical and Health Informatics.
 
 ¹ Department of Intelligent Systems, KTH Royal Institute of Technology, Stockholm, Sweden  
