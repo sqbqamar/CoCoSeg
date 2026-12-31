@@ -1,0 +1,24 @@
+﻿camus_ef: 300 score-learning units, 200 held-out units
+  measurement MAE on D before/after recentring: 7.778/7.651, 6.259/6.056, 5.960/6.021, 17.519/17.987, 0.049/0.049
+reference scales: lambda_miss_ref=13.9082 lambda_cov_ref=188.663
+gamma_miss=0.01   gamma_cov=0      -> val_coverage=0.9474 val_size=2568.3
+gamma_miss=0.01   gamma_cov=0.1    -> val_coverage=0.9211 val_size=10992
+gamma_miss=0.01   gamma_cov=1      -> val_coverage=0.9211 val_size=7517.4
+gamma_miss=0.03   gamma_cov=0      -> val_coverage=0.9211 val_size=2175.4
+gamma_miss=0.03   gamma_cov=0.1    -> val_coverage=0.8947 val_size=4895.2
+gamma_miss=0.03   gamma_cov=1      -> val_coverage=0.9474 val_size=4737
+gamma_miss=1      gamma_cov=0      -> val_coverage=0.9474 val_size=2041.6
+gamma_miss=1      gamma_cov=0.1    -> val_coverage=0.9474 val_size=2580.3
+gamma_miss=1      gamma_cov=1      -> val_coverage=0.9474 val_size=1562.1
+gamma_miss=10     gamma_cov=0      -> val_coverage=0.9474 val_size=1570.9
+gamma_miss=10     gamma_cov=0.1    -> val_coverage=0.9474 val_size=2479.7
+gamma_miss=10     gamma_cov=1      -> val_coverage=0.9211 val_size=1724.6
+  icnn: 721s {'gamma': (0.03, 0.1)}
+  kappa = 2.127 (0.85 x balanced); candidates 0.40:7.213, 0.55:6.901, 0.70:6.678, 0.85:6.545, 1.00:6.613, 1.20:6.630, 1.50:6.692, 2.00:6.777, 3.00:7.010
+  joint tabulated in 524s
+region  icnn             coverage=90.44±3.82  size=13.76±0.91
+joint   joint            coverage=90.71±3.94  region=19.21±0.84  width=35.35±2.28  median=35.19±2.29  width_raw=35.35±2.28  area=165.91±10.85  stretch=2.02±0.08  core=36.03±2.99  len_EDV=87.28±3.81  len_ESV=71.14±3.03  len_LAV=76.06±3.51  len_Vepi=215.87±9.58  len_index=0.70±0.03  index_len=64.36±2.79  index_cov=100.00±0.07
+joint   separate         coverage=91.82±3.84  region=17.30±1.55  width=40.36±2.81  median=40.20±2.82  width_raw=40.36±2.81  area=189.53±13.20  stretch=2.19±0.10  core=29.88±3.32  len_EDV=78.74±7.17  len_ESV=64.17±5.87  len_LAV=68.62±6.26  len_Vepi=194.80±17.59  len_index=0.63±0.06  index_len=58.75±5.03  index_cov=99.86±0.49
+joint   band_only        coverage=90.37±4.33  region=13.62±19.57  width=31.80±3.79  median=31.64±3.80  width_raw=31.80±3.79  area=149.11±17.84  stretch=1.90±0.13  core=40.76±5.11  measure_cov=0.00±0.00  len_EDV=243.50±36.52  len_ESV=187.19±27.93  len_LAV=132.39±14.64  len_Vepi=585.57±79.61  len_index=-0.50±0.05  index_len=-50.03±5.48  index_cov=0.00±0.00
+joint   marginal         coverage=92.75±3.61  region=22.62±1.98  len_EDV=55.35±7.61  len_ESV=52.16±9.59  len_LAV=55.42±9.12  len_Vepi=90.93±6.66  len_index=0.40±0.09  index_len=39.44±8.51  index_cov=98.14±1.96  own_index_len=20.20±1.62  own_index_cov=90.60±3.92
+done in 1254s

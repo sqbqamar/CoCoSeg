@@ -1,0 +1,21 @@
+{
+ "name": "camus",
+ "slack": 0.0001,
+ "pairs": 20,
+ "stored_score_reproduced": 0.0,
+ "units_in_region": 10249,
+ "units_outside_ranges": 0,
+ "units_outside_ratio": 0,
+ "rounding_all_units_rel_max": 1.0448765819063064e-05,
+ "problems": 200,
+ "convexity_min_eigenvalue": 0.09713155719937026,
+ "optimum_margin_min": 6.749000294070662e-06,
+ "optimum_margin_max": 0.0002484389780015306,
+ "rounding_points": 9600,
+ "single_region_excess_max": -6.473444758792191e-06,
+ "rounding_rel_max": 7.909744050780555e-06,
+ "tau_min": 1.0716646909713745,
+ "tau_max": 2.888417720794678,
+ "seconds": 69.2,
+ "pass": true
+}

@@ -1,0 +1,21 @@
+{
+ "name": "isic",
+ "slack": 0.0001,
+ "pairs": 20,
+ "stored_score_reproduced": 0.0,
+ "units_in_region": 98613,
+ "units_outside_ranges": 0,
+ "units_outside_ratio": 0,
+ "rounding_all_units_rel_max": 1.0615247881890886e-05,
+ "problems": 120,
+ "convexity_min_eigenvalue": 0.04349337211710402,
+ "optimum_margin_min": 5.773418714194456e-05,
+ "optimum_margin_max": 0.00035624317274063344,
+ "rounding_points": 5760,
+ "single_region_excess_max": -5.681904167009755e-05,
+ "rounding_rel_max": 4.314094841379585e-06,
+ "tau_min": 2.111029863357544,
+ "tau_max": 6.34455680847168,
+ "seconds": 25.1,
+ "pass": true
+}

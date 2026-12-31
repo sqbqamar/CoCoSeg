@@ -1,0 +1,55 @@
+{
+ "development": {
+  "kvasir": 900,
+  "clinicdb": 550
+ },
+ "Kvasir": {
+  "n": 100,
+  "max_corr_median": 0.843544602394104,
+  "max_corr_q10": 0.7493605017662048,
+  "max_corr_q90": 0.9070024490356445,
+  "above_095": 0.0,
+  "above_090": 0.16,
+  "same_source_median": 0.843544602394104
+ },
+ "CVC-ClinicDB": {
+  "n": 62,
+  "max_corr_median": 0.9609381556510925,
+  "max_corr_q10": 0.9054768681526184,
+  "max_corr_q90": 0.9870778918266296,
+  "above_095": 0.6612903225806451,
+  "above_090": 0.9032258064516129,
+  "same_source_median": 0.9609381556510925,
+  "nearest_frame_gap_median": 1.0,
+  "nearest_frame_gap_le2": 0.6290322580645161,
+  "adjacent_share": 1.0,
+  "within_test_max_corr_median": 0.9292998313903809
+ },
+ "CVC-ColonDB": {
+  "n": 380,
+  "max_corr_median": 0.794685959815979,
+  "max_corr_q10": 0.7180073261260986,
+  "max_corr_q90": 0.8758848309516907,
+  "above_095": 0.0,
+  "above_090": 0.005263157894736842,
+  "same_source_median": 0.794685959815979
+ },
+ "CVC-300": {
+  "n": 60,
+  "max_corr_median": 0.7730797529220581,
+  "max_corr_q10": 0.7471350431442261,
+  "max_corr_q90": 0.8375762104988098,
+  "above_095": 0.0,
+  "above_090": 0.0,
+  "same_source_median": 0.7730797529220581
+ },
+ "ETIS-LaribPolypDB": {
+  "n": 196,
+  "max_corr_median": 0.788217306137085,
+  "max_corr_q10": 0.7058268785476685,
+  "max_corr_q90": 0.8592264652252197,
+  "above_095": 0.0,
+  "above_090": 0.025510204081632654,
+  "same_source_median": 0.788217306137085
+ }
+}

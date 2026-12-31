@@ -1,0 +1,9 @@
+data,case,unit,structure,pixels_outside
+polyp,median,318,polyp,4755
+polyp,worst,325,polyp,22667
+isic,median,ISIC_0022572,lesion,366
+isic,worst,ISIC_0021833,lesion,26584
+camus,median,patient0127,left atrium,16
+camus,worst,patient0093,left atrium,631
+refuge,median,T0006,cup,36
+refuge,worst,T0237,cup,194

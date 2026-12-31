@@ -1,0 +1,13 @@
+.made_by_make_github
+__pycache__/
+*.pyc
+.venv/
+CoCoNet-code/
+CoCoSeg/data/
+CoCoSeg/checkpoints/
+CoCoSeg/results/predictions/
+CoCoSeg/results/conformal/*/fields_*.npy
+CoCoSeg/results/conformal/*/nets_*.pt
+CoCoSeg/results/conformal/*/copula.pt
+paper/build/
+paper/tables/

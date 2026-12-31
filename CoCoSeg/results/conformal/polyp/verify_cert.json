@@ -1,0 +1,21 @@
+{
+ "name": "polyp",
+ "slack": 0.0001,
+ "pairs": 20,
+ "stored_score_reproduced": 0.0,
+ "units_in_region": 73584,
+ "units_outside_ranges": 0,
+ "units_outside_ratio": 0,
+ "rounding_all_units_rel_max": 7.794626099434896e-06,
+ "problems": 120,
+ "convexity_min_eigenvalue": 0.00018779439012384103,
+ "optimum_margin_min": 0.00013259206948590396,
+ "optimum_margin_max": 0.0008654468560482798,
+ "rounding_points": 5760,
+ "single_region_excess_max": -0.00013129074137063768,
+ "rounding_rel_max": 6.150003937599331e-06,
+ "tau_min": 11.448486328125,
+ "tau_max": 34.371055603027344,
+ "seconds": 41.9,
+ "pass": true
+}

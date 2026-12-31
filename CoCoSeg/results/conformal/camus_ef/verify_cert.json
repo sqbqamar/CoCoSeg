@@ -1,0 +1,21 @@
+{
+ "name": "camus_ef",
+ "slack": 0.0001,
+ "pairs": 20,
+ "stored_score_reproduced": 0.0,
+ "units_in_region": 7094,
+ "units_outside_ranges": 0,
+ "units_outside_ratio": 0,
+ "rounding_all_units_rel_max": 5.655425741096481e-06,
+ "problems": 240,
+ "convexity_min_eigenvalue": 0.08251371971232291,
+ "optimum_margin_min": 7.803896677427424e-06,
+ "optimum_margin_max": 0.00040933374286833413,
+ "rounding_points": 11520,
+ "single_region_excess_max": -7.61742718047298e-06,
+ "rounding_rel_max": 5.126610474628107e-06,
+ "tau_min": 3.373561143875122,
+ "tau_max": 8.591788751898834,
+ "seconds": 67.1,
+ "pass": true
+}

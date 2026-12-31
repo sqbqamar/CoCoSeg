@@ -1,0 +1,17 @@
+data,example,unit,method,band_width_px
+polyp,typical,237,margin,78.16
+polyp,typical,237,full,26.89
+polyp,hard,12,margin,58.31
+polyp,hard,12,full,76.78
+isic,typical,ISIC_0018209,margin,101.5
+isic,typical,ISIC_0018209,full,44.94
+isic,hard,ISIC_0015558,margin,115.8
+isic,hard,ISIC_0015558,full,77.8
+camus,typical,patient0249,margin,35.67
+camus,typical,patient0249,full,32.78
+camus,hard,patient0138,margin,34.67
+camus,hard,patient0138,full,34.6
+refuge,typical,T0261,margin,27.71
+refuge,typical,T0261,full,25.02
+refuge,hard,T0249,margin,27.71
+refuge,hard,T0249,full,29.01

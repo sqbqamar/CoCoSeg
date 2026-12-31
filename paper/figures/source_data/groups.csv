@@ -1,0 +1,67 @@
+block,group,method,coverage,sd
+"Colonoscopy, object size",small,margin,97.56,1.147
+"Colonoscopy, object size",small,scaled_margin,93.18,2.32
+"Colonoscopy, object size",small,full,92.28,3.394
+"Colonoscopy, object size",medium,margin,90.65,2.316
+"Colonoscopy, object size",medium,scaled_margin,88.53,2.701
+"Colonoscopy, object size",medium,full,90.17,1.982
+"Colonoscopy, object size",large,margin,82.12,4.035
+"Colonoscopy, object size",large,scaled_margin,88.55,2.609
+"Colonoscopy, object size",large,full,87.64,2.768
+"Colonoscopy, source",Kvasir,margin,88.31,4.67
+"Colonoscopy, source",Kvasir,scaled_margin,93.38,2.763
+"Colonoscopy, source",Kvasir,full,90.15,3.286
+"Colonoscopy, source",CVC-ClinicDB,margin,99.08,1.463
+"Colonoscopy, source",CVC-ClinicDB,scaled_margin,98.75,1.821
+"Colonoscopy, source",CVC-ClinicDB,full,99.92,0.5127
+"Colonoscopy, source",CVC-ColonDB,margin,85.31,2.927
+"Colonoscopy, source",CVC-ColonDB,scaled_margin,84.27,3.384
+"Colonoscopy, source",CVC-ColonDB,full,85.33,3.338
+"Colonoscopy, source",CVC-300,margin,100,0
+"Colonoscopy, source",CVC-300,scaled_margin,99.71,0.9573
+"Colonoscopy, source",CVC-300,full,94.75,3.458
+"Colonoscopy, source",ETIS,margin,94.4,2.119
+"Colonoscopy, source",ETIS,scaled_margin,93.99,2.109
+"Colonoscopy, source",ETIS,full,94.52,2.103
+"Dermoscopy, object size",small,margin,98.56,0.7113
+"Dermoscopy, object size",small,scaled_margin,93.68,1.531
+"Dermoscopy, object size",small,full,94.95,1.828
+"Dermoscopy, object size",medium,margin,95.58,1.577
+"Dermoscopy, object size",medium,scaled_margin,92.06,1.776
+"Dermoscopy, object size",medium,full,91.7,2.089
+"Dermoscopy, object size",large,margin,76.06,4.255
+"Dermoscopy, object size",large,scaled_margin,84.39,3.362
+"Dermoscopy, object size",large,full,83.82,2.949
+"Echocardiography, object size",small,margin,85.43,5.143
+"Echocardiography, object size",small,scaled_margin,86.96,5.631
+"Echocardiography, object size",small,full,84.76,6.714
+"Echocardiography, object size",medium,margin,93.1,4.037
+"Echocardiography, object size",medium,scaled_margin,94.77,3.818
+"Echocardiography, object size",medium,full,92.46,4.539
+"Echocardiography, object size",large,margin,92.23,6.034
+"Echocardiography, object size",large,scaled_margin,89.64,4.793
+"Echocardiography, object size",large,full,93.9,4.629
+"Echocardiography, image quality",good,margin,94.72,3.161
+"Echocardiography, image quality",good,scaled_margin,95.33,3.078
+"Echocardiography, image quality",good,full,92.09,5.402
+"Echocardiography, image quality",medium,margin,87.73,5.721
+"Echocardiography, image quality",medium,scaled_margin,86.89,5.549
+"Echocardiography, image quality",medium,full,89.67,4.378
+"Echocardiography, image quality",poor,margin,88.41,7.228
+"Echocardiography, image quality",poor,scaled_margin,90.44,6.562
+"Echocardiography, image quality",poor,full,88.99,7.25
+"Fundus, object size",small,margin,89.27,3.897
+"Fundus, object size",small,scaled_margin,85.75,4.441
+"Fundus, object size",small,full,89.75,4.07
+"Fundus, object size",medium,margin,90.82,3.103
+"Fundus, object size",medium,scaled_margin,90.15,3.9
+"Fundus, object size",medium,full,90.16,3.268
+"Fundus, object size",large,margin,89.45,3.843
+"Fundus, object size",large,scaled_margin,93.93,2.96
+"Fundus, object size",large,full,89.51,4.149
+Calibrated on other data,unseen sources,margin,88.19,0.9275
+Calibrated on other data,unseen sources,scaled_margin,78.58,1.826
+Calibrated on other data,unseen sources,full,78.88,1.685
+Calibrated on other data,poor echo,margin,87.03,2.225
+Calibrated on other data,poor echo,scaled_margin,90.01,1.81
+Calibrated on other data,poor echo,full,88.74,1.99

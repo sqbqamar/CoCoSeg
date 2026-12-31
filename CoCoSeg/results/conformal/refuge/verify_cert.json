@@ -1,0 +1,21 @@
+{
+ "name": "refuge",
+ "slack": 0.0001,
+ "pairs": 20,
+ "stored_score_reproduced": 0.0,
+ "units_in_region": 26825,
+ "units_outside_ranges": 0,
+ "units_outside_ratio": 0,
+ "rounding_all_units_rel_max": 6.024290477337205e-06,
+ "problems": 200,
+ "convexity_min_eigenvalue": 0.09250299427859428,
+ "optimum_margin_min": 4.991636241291619e-06,
+ "optimum_margin_max": 0.0003577271724708453,
+ "rounding_points": 9600,
+ "single_region_excess_max": -4.992830591965536e-06,
+ "rounding_rel_max": 4.678498802848457e-06,
+ "tau_min": 2.0191140174865723,
+ "tau_max": 4.777811050415039,
+ "seconds": 67.4,
+ "pass": true
+}

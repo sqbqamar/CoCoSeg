@@ -1,0 +1,14 @@
+torch==2.8.0
+torchvision==0.23.0
+timm==1.0.22
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+opencv-python==4.10.0.84
+pandas==3.1.0
+pyarrow==26.0.1
+PyYAML==6.0.3
+huggingface-hub==2.3.0
+matplotlib==3.11.2
+pymupdf==2.3
+python-pptx==1.0.2
